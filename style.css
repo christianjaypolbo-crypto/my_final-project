@@ -1,0 +1,169 @@
+/* General Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ---------- LOGIN PAGE ---------- */
+
+.login-body {
+    background: linear-gradient(to bottom right, #005bea, #00c6fb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: #ffffffdd;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.login-container h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #005bea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+
+/* ---------- MAIN NAVBAR ---------- */
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    position: fixed;
+    top: 0;
+    background: rgba(0, 0, 0, 0.2);
+    /* Transparent background */
+    backdrop-filter: blur(8px);
+    z-index: 100;
+    color: #fff;
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Logout button */
+
+.logout-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* ---------- HOME SECTION ---------- */
+
+.home-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 150px 80px;
+    background: #f0f8ff;
+}
+
+.profile-img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+}
+
+
+/* ---------- ABOUT ---------- */
+
+.about-section,
+.projects-section,
+.contact-section {
+    padding: 80px;
+    background: white;
+}
+
+.about-section h2,
+.projects-section h2,
+.contact-section h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+
+/* ---------- PROJECT CARDS ---------- */
+
+.project-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.project-card {
+    width: 30%;
+    background: #f7f7f7;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 10px #ddd;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+/* ---------- CONTACT ---------- */
+
+.contact-section form input,
+.contact-section form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.contact-section form textarea {
+    height: 120px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #005bea;
+    color: white;
+}
